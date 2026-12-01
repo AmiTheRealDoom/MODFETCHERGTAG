@@ -15,8 +15,13 @@
     "Version": "2.0"
   },
   {
-    "ModName": "OutsideXMenu",
-    "URL": "https://github.com/max13porter13/Outsidexmenu-made-by-evil90/releases/download/Outsidexmenu.dll/OutsideXMenu.dll",
-    "Version": "???"
+    "ModName": "Removed Mod",
+    "URL": "",
+    "Version": "Removed"
+  },
+  {
+    "ModName": "Pixelyth Menu",
+    "URL": "https://github.com/PixelCattt/Pixelyth-Menu/releases/download/v9.2.0/Pixelyth-Menu.dll",
+    "Version": "v9.2.0"
   }
 ]
