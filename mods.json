@@ -2,7 +2,9 @@
   {
     "ModName": "Walk Simulator",
     "URL": "https://github.com/ZlothY29IQ/WalkSimulator/releases/download/V1.0.7/WalkSimulator.dll",
-    "Version": "V1.0.7"
+    "Version": "V1.0.7",
+    "Author": "",
+    "Group": "Gorilla Tag PC use"
   },
   {
     "ModName": "Utila (November 2026 Edition - Repository Archived)",
@@ -15,9 +17,9 @@
     "Version": "2.0"
   },
   {
-   "ModName": "The Basic Modpack",
-   "URL": "Includes: Pixelyth Menu, Gorilla Shirts, Utilla (Optional Mods: Walk Simulator) and more",
-   "Version": "Coming Soon..."
+    "ModName": "The Basic Modpack",
+    "URL": "Includes: Pixelyth Menu, Gorilla Shirts, Utilla (Optional Mods: Walk Simulator) and more",
+    "Version": "Coming Soon..."
   },
   {
     "ModName": "Pixelyth Menu",
