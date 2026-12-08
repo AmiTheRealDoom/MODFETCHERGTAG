@@ -28,6 +28,8 @@
   {
     "ModName": "Pixelyth Menu",
     "URL": "https://github.com/PixelCattt/Pixelyth-Menu/releases/download/v9.2.0/Pixelyth-Menu.dll",
-    "Version": "9.2.0"
+    "Version": "9.2.0",
+    "Author": "",
+    "Group": "Core"
   }
 ]
