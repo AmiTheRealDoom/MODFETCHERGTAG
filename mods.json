@@ -11,8 +11,9 @@
     "ModName": "Utila (November 2026 Edition - Repository Archived)",
     "URL": "https://github.com/sirkingbinx/Utilla/releases/download/1.7.3/Utilla.dll",
     "Version": "",
-    "Author": "",
-    "Group": "Archived"
+    "Author": "sirkingbinx",
+    "Group": "Archived",
+    "Dependencies": []
   },
   {
     "ModName": "GorillaShirts",
