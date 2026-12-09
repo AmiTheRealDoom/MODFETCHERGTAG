@@ -22,8 +22,15 @@
   },
   {
     "ModName": "The Basic Modpack",
-    "URL": "Includes: Pixelyth Menu, Gorilla Shirts, Utilla (Optional Mods: Walk Simulator) and more",
-    "Version": "Coming Soon..."
+    "URL": "",
+    "Version": "Testing",
+    "Author": "IamDoom",
+    "Group": "Core",
+    "Dependencies": [
+      "Pixelyth Menu",
+      "Utila (November 2026 Edition - Repository Archived)",
+      "GorillaShirts"
+    ]
   },
   {
     "ModName": "Pixelyth Menu",
