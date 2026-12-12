@@ -42,5 +42,13 @@
     "Author": "PixelCattt",
     "Group": "Core",
     "Dependencies": []
+  },
+  {
+    "ModName": "https://github.com/sirkingbinx/Utilla/releases/download/1.7.3/Utilla.dll",
+    "URL": "https://github.com/sirkingbinx/Utilla/releases/download/1.7.3/Utilla.dll",
+    "Version": "https://github.com/sirkingbinx/Utilla/releases/download/1.7.3/Utilla.dll",
+    "Author": "https://github.com/sirkingbinx/Utilla/releases/download/1.7.3/Utilla.dll",
+    "Group": "",
+    "Dependencies": []
   }
 ]
